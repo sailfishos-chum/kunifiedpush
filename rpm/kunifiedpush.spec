@@ -6,9 +6,7 @@
 %global clientonly 0
 
 Name:       kde-kunifiedpush
-#Version:    25.08.2
-# Newer versions need openssl >= 3.0.0.
-Version:    25.04.3
+Version:    25.08.2
 Release:    1%{?dist}
 Summary:    UnifiedPush client library
 
@@ -38,7 +36,7 @@ BuildRequires:  kf6-kservice-devel
 BuildRequires:  kf6-solid-devel
 
 # we need openssl/param_build.h
-#BuildRequires:  pkgconfig(openssl) >= 3.0.0
+BuildRequires:  pkgconfig(openssl) >= 3.0.0
 
 %description
 %{summary}.
