@@ -1,0 +1,21 @@
+diff -Naur a/CMakeLists.txt b/CMakeLists.txt
+--- a/CMakeLists.txt	2025-06-30 17:59:56.000000000 +0200
++++ b/CMakeLists.txt	2025-10-27 10:47:53.546862594 +0100
+@@ -42,7 +42,7 @@
+     # for the KCM
+     if (NOT KUNIFIEDPUSH_CLIENT_ONLY)
+         find_package(Qt6 ${QT_MIN_VERSION} REQUIRED COMPONENTS WebSockets)
+-        find_package(KF6 ${KF_MIN_VERSION} REQUIRED COMPONENTS CoreAddons I18n Service KCMUtils)
++        find_package(KF6 ${KF_MIN_VERSION} REQUIRED COMPONENTS CoreAddons I18n Service)
+     endif()
+ else()
+     find_package(Gradle REQUIRED)
+diff -Naur a/src/CMakeLists.txt b/src/CMakeLists.txt
+--- a/src/CMakeLists.txt	2025-06-30 17:59:56.000000000 +0200
++++ b/src/CMakeLists.txt	2025-10-27 10:48:51.216806716 +0100
+@@ -4,5 +4,4 @@
+ add_subdirectory(client)
+ if (NOT ANDROID AND NOT KUNIFIEDPUSH_CLIENT_ONLY)
+     add_subdirectory(distributor)
+-    add_subdirectory(kcm)
+ endif()
