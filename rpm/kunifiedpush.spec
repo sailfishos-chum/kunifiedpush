@@ -90,4 +90,5 @@ UnifiedPush distributor daemon
 %{_bindir}/kunifiedpush-distributor
 %exclude %{_sysconfdir}/xdg/autostart/org.kde.kunifiedpush-distributor.desktop
 %exclude %{_kf6_qtplugindir}/plasma/kcms/systemsettings/kcm_push_notifications.so
+%exclude %{_datadir}/locale/*/LC_MESSAGES/kcm_push_notifications.mo
 %exclude %{_kf6_datadir}/applications/kcm_push_notifications.desktop
